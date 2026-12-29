@@ -1,0 +1,66 @@
+.checkpoint-page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f5f7ff 0%, #eef2ff 50%, #fdf2f8 100%);
+  padding: 40px 16px;
+}
+
+.product-card {
+  max-width: 390px;
+  width: 100%;
+  border: none;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 14px 35px rgba(30, 41, 59, 0.12);
+  background: #ffffff;
+}
+
+.product-image {
+  height: 230px;
+  object-fit: cover;
+}
+
+.product-name {
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: #0f172a;
+  margin-bottom: 8px;
+}
+
+.product-price {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #4f46e5;
+  margin-bottom: 10px;
+}
+
+.product-description {
+  font-size: 0.95rem;
+  color: #475569;
+  margin-bottom: 0;
+}
+
+.greeting-box {
+  max-width: 390px;
+  width: 100%;
+  margin-top: 20px;
+  padding: 18px 20px;
+  border-radius: 16px;
+  background: #ffffff;
+  box-shadow: 0 8px 24px rgba(30, 41, 59, 0.08);
+  text-align: center;
+}
+
+.greeting-text {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #1e293b;
+  margin-bottom: 12px;
+}
+
+.greeting-badge-img {
+  width: 76px;
+  height: 76px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #4f46e5;
+}
